@@ -4,7 +4,8 @@
     "marvel": false,
     "kitty": false,
     "marlingsan": true,
-    "kittymiau": true
+    "kittymiau": true,
+    "ender": true
   },
   "jugadores": {
     "chrispro32": {
@@ -534,6 +535,19 @@
         },
         {
           "fecha": 1795816126372,
+          "tipo": "in",
+          "titulo": "Bono Único de Bienvenida",
+          "det": "Otorgado una sola vez en la vida",
+          "monto": "+15 PM"
+        }
+      ]
+    },
+    "ender": {
+      "bolsa": 0,
+      "partidas": 0,
+      "historial": [
+        {
+          "fecha": 1797201130849,
           "tipo": "in",
           "titulo": "Bono Único de Bienvenida",
           "det": "Otorgado una sola vez en la vida",
