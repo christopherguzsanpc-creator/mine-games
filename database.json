@@ -543,9 +543,16 @@
       ]
     },
     "ender": {
-      "bolsa": 0,
+      "bolsa": 3.2,
       "partidas": 1,
       "historial": [
+        {
+          "fecha": 1797201168284,
+          "tipo": "in",
+          "titulo": "Premio: Carrera HD",
+          "det": "Acreditado en Bolsa",
+          "monto": "+3,2 PM"
+        },
         {
           "fecha": 1797201158465,
           "tipo": "out",
